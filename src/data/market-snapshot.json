@@ -1,12 +1,12 @@
 {
-  "updatedAt": "纽约 2026/12/21 17:15:59",
-  "beijingUpdatedAt": "北京 2026/12/22 06:15:59",
+  "updatedAt": "纽约 2026/12/22 17:15:59",
+  "beijingUpdatedAt": "北京 2026/12/23 06:15:59",
   "index": {
     "symbol": "^NDX",
     "name": "Nasdaq 100 Index",
-    "price": 27897.916015625,
-    "change": 71.15625,
-    "changesPercentage": 0.2557115905672239
+    "price": 27528.255859375,
+    "change": -369.6640625,
+    "changesPercentage": -1.3250595870057797
   },
   "stocks": [
     {
