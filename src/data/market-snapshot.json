@@ -1,148 +1,148 @@
 {
-  "updatedAt": "纽约 2026/12/22 17:15:59",
-  "beijingUpdatedAt": "北京 2026/12/23 06:15:59",
+  "updatedAt": "纽约 2026/12/23 17:15:59",
+  "beijingUpdatedAt": "北京 2026/12/24 06:15:59",
   "index": {
     "symbol": "^NDX",
     "name": "Nasdaq 100 Index",
-    "price": 27528.255859375,
-    "change": -369.6640625,
-    "changesPercentage": -1.3250595870057797
+    "price": 27865.04296875,
+    "change": 336.783203125,
+    "changesPercentage": 1.2234089840489912
   },
   "stocks": [
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
-      "price": 342.010009765625,
-      "change": 4.25,
-      "changesPercentage": 1.258289873614439,
+      "price": 342.42999267578125,
+      "change": 0.889984130859375,
+      "changesPercentage": 0.260579758913462,
       "weight": 8.72,
-      "contribution": 0.11
+      "contribution": 0.02
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 458.760009765625,
-      "change": 6.610015869140625,
-      "changesPercentage": 1.461907764761339,
+      "price": 460.2099914550781,
+      "change": 1.29998779296875,
+      "changesPercentage": 0.28327728369284305,
       "weight": 8.11,
-      "contribution": 0.12
+      "contribution": 0.02
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 141.44000244140625,
-      "change": 0.220001220703125,
-      "changesPercentage": 0.1557861625842221,
+      "price": 140.80999755859375,
+      "change": 5.8800048828125,
+      "changesPercentage": 4.357819018742086,
       "weight": 7.95,
-      "contribution": 0.01
+      "contribution": 0.35
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.com, Inc.",
-      "price": 269.6199951171875,
-      "change": 5.239990234375,
-      "changesPercentage": 1.981991881987311,
+      "price": 273.239990234375,
+      "change": 0.410003662109375,
+      "changesPercentage": 0.15027807876271534,
       "weight": 5.24,
-      "contribution": 0.1
+      "contribution": 0.01
     },
     {
       "symbol": "META",
       "name": "Meta Platforms, Inc.",
-      "price": 722.489990234375,
-      "change": 10.02996826171875,
-      "changesPercentage": 1.4077938343751297,
+      "price": 732.0399780273438,
+      "change": 9.54998779296875,
+      "changesPercentage": 1.3218159313004108,
       "weight": 4.83,
-      "contribution": 0.07
+      "contribution": 0.06
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Inc.",
-      "price": 290.1600036621094,
-      "change": 7.670013427734375,
-      "changesPercentage": 2.715145206161377,
+      "price": 289.4200134277344,
+      "change": -0.5,
+      "changesPercentage": -0.1724613606658204,
       "weight": 3.92,
-      "contribution": 0.11
+      "contribution": -0.01
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc.",
-      "price": 399.7900085449219,
-      "change": 8.740020751953125,
-      "changesPercentage": 2.2350136874522297,
+      "price": 399.6499938964844,
+      "change": 10.709991455078125,
+      "changesPercentage": 2.753635879017506,
       "weight": 3.11,
-      "contribution": 0.07
+      "contribution": 0.09
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices, Inc.",
-      "price": 504.94000244140625,
-      "change": -7.9000244140625,
-      "changesPercentage": -1.5404461431184127,
+      "price": 487.6199951171875,
+      "change": 11.97998046875,
+      "changesPercentage": 2.5187074467661916,
       "weight": 1.94,
-      "contribution": -0.03
+      "contribution": 0.05
     },
     {
       "symbol": "QCOM",
       "name": "QUALCOMM Incorporated",
-      "price": 165.14999389648438,
-      "change": -3.70001220703125,
-      "changesPercentage": -2.19130119827352,
+      "price": 164.19000244140625,
+      "change": 2.4000091552734375,
+      "changesPercentage": 1.4834101334245775,
       "weight": 1.42,
-      "contribution": -0.03
+      "contribution": 0.02
     },
     {
       "symbol": "MU",
       "name": "Micron Technology, Inc.",
-      "price": 800,
-      "change": -6.3699951171875,
-      "changesPercentage": -0.7899593431997387,
+      "price": 771.030029296875,
+      "change": -2.88995361328125,
+      "changesPercentage": -0.37341762418567015,
       "weight": 1.18,
-      "contribution": -0.01
+      "contribution": 0
     },
     {
       "symbol": "MRVL",
       "name": "Marvell Technology, Inc.",
-      "price": 174.89999389648438,
-      "change": -0.3000030517578125,
-      "changesPercentage": -0.17123462156591235,
+      "price": 164.5800018310547,
+      "change": 3.0500030517578125,
+      "changesPercentage": 1.8881960470544672,
       "weight": 0.86,
-      "contribution": 0
+      "contribution": 0.02
     },
     {
       "symbol": "ADBE",
       "name": "Adobe Inc.",
-      "price": 202.61000061035156,
-      "change": -2.4799957275390625,
-      "changesPercentage": -1.2092231565762042,
+      "price": 205.05999755859375,
+      "change": -0.8300018310546875,
+      "changesPercentage": -0.4031287743529022,
       "weight": 1.72,
-      "contribution": -0.02
+      "contribution": -0.01
     },
     {
       "symbol": "NFLX",
       "name": "Netflix, Inc.",
-      "price": 63.06999969482422,
-      "change": 1.5400009155273438,
-      "changesPercentage": 2.502845678660262,
+      "price": 64.75,
+      "change": 1.5499992370605469,
+      "changesPercentage": 2.4525304087804187,
       "weight": 2.51,
       "contribution": 0.06
     },
     {
       "symbol": "COST",
       "name": "Costco Wholesale Corporation",
-      "price": 1030.56005859375,
-      "change": -10.4599609375,
-      "changesPercentage": -1.0047799985834958,
+      "price": 1046.5699462890625,
+      "change": -1.1300048828125,
+      "changesPercentage": -0.10785577316755289,
       "weight": 2.88,
-      "contribution": -0.03
+      "contribution": 0
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 391.5400085449219,
-      "change": -1.78997802734375,
-      "changesPercentage": -0.4550830316657999,
+      "price": 394.0199890136719,
+      "change": 1.8599853515625,
+      "changesPercentage": 0.47429246587958773,
       "weight": 2.63,
-      "contribution": -0.01
+      "contribution": 0.01
     }
   ]
 }
