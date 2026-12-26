@@ -4,9 +4,9 @@
   "index": {
     "symbol": "^NDX",
     "name": "Nasdaq 100 Index",
-    "price": 28003.51171875,
-    "change": 138.47265625,
-    "changesPercentage": 0.49694047059977997
+    "price": 28003.509765625,
+    "change": 138.470703125,
+    "changesPercentage": 0.4969334613686225
   },
   "stocks": [
     {
